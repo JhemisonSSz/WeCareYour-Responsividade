@@ -3,7 +3,7 @@
 <p>Este é o terceiro projeto desenvolvido durante minha jornada de aprendizado no DevClub. O foco principal deste projeto foi aprimorar e consolidar meus conhecimentos sobre responsividade. O objetivo foi aplicar técnicas de design responsivo, permitindo que a interface seja funcional e esteticamente agradável.</p>
 <br>
 <p>Você pode conferir o resultado final do projeto clicando no link abaixo:</p>
-<a href="http://127.0.0.1:5500/Desafio%203/index.html">[Acesse aqui a página do projeto]</a>
+<a href="https://jhemisonssz.github.io/WeCareYour-Responsividade/">[Acesse aqui a página do projeto]</a>
 <br>
 <div>
 <img width="540" src="https://github.com/JhemisonSSz/WeCareYour-Responsividade/blob/main/assets/WeCareDesktop.png?raw=true"/>
